@@ -2,7 +2,7 @@
 
 An serverless API endpoint for generating Apple wallet pass based on some configurations.
 
-For more details, please refer to my article [SwiftUI + Typescript: Create Your OWN Wallet Pass You Like!]()
+For more details, please refer to my article [SwiftUI + Typescript: Create Your OWN Wallet Pass You Like!](https://medium.com/@itsuki.enjoy/swiftui-create-your-own-wallet-pass-you-like-with-a-typescript-endpoint-f9989c3dfba5)
 
 ## Configuration Parameters
 
